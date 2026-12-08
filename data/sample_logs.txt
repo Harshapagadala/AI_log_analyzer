@@ -1,0 +1,10 @@
+
+2026-12-08 10:15:21 INFO Order received: ORD1001
+2026-12-08 10:15:22 INFO Inventory validation started
+2026-12-08 10:15:23 ERROR Database connection timeout
+2026-12-08 10:15:24 WARN Retry attempt 1 failed
+2026-12-08 10:15:25 ERROR Order processing failed
+2026-12-08 10:15:26 INFO Order received: ORD1002
+2026-12-08 10:15:27 INFO Inventory validation successful
+2026-12-08 10:15:28 WARN Inventory response delayed
+2026-12-08 10:15:29 INFO Order processed: ORD1002

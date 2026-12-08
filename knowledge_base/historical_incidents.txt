@@ -1,0 +1,22 @@
+
+INCIDENT ID: INC001
+ISSUE: Database connection timeout
+SYMPTOMS: Application unable to establish database connection.
+POSSIBLE CAUSE: Database connection pool exhaustion.
+RESOLUTION: Check active database connections, connection pool limits and database availability.
+
+---
+
+INCIDENT ID: INC002
+ISSUE: MQ connection failure
+SYMPTOMS: Messages are not being consumed from the queue.
+POSSIBLE CAUSE: Messaging service unavailable or connection configuration issue.
+RESOLUTION: Verify MQ service health, queue manager availability and connection settings.
+
+---
+
+INCIDENT ID: INC003
+ISSUE: Inventory validation timeout
+SYMPTOMS: Order processing delayed during inventory validation.
+POSSIBLE CAUSE: Slow inventory service response.
+RESOLUTION: Check inventory service health, API latency and downstream dependencies.
